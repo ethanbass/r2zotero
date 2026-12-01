@@ -1,7 +1,7 @@
 #' r -> Zotero
 #'
-#' Send citations from the \code{\link{citation}} function directly to Zotero
-#' library through the Zotero JSON web API.
+#' Send citations from the [citation()] function directly to the Zotero
+#' desktop application through its local connector.
 #'
 #' As with Zotero browser plugins, the Zotero desktop application must be
 #' running for the function to work.

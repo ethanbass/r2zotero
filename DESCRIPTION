@@ -7,8 +7,9 @@ Authors@R: c(
            comment = c(ORCID = "0000-0002-6175-6739"))
   )
 Maintainer: Ethan Bass <ethanbass@gmail.com>
-Description: Facilitates the citation of R packages by importing citations from 
-    'CITATION' file directly to a local Zotero library using the Zotero Web API.
+Description: Facilitates the citation of R packages by sending the citations
+    from their 'CITATION' files to the 'Zotero' desktop application through its
+    local connector.
 License: MIT + file LICENSE
 URL: https://github.com/ethanbass/r2zotero/
 BugReports: https://github.com/ethanbass/r2zotero/issues/

@@ -7,8 +7,7 @@
   [![r-universe status badge](https://ethanbass.r-universe.dev/badges/r2zotero)](https://ethanbass.r-universe.dev/r2zotero)
 <!-- badges: end -->
 
-**R2zotero** aims to facilitate citation of R packages by importing citations from an R package's 'CITATION' file directly to a local [Zotero](https://www.zotero.org/) 
-library using the [Zotero Web API](https://www.zotero.org/support/dev/web_api/v3/start). 
+**R2zotero** aims to facilitate citation of R packages by sending the citations in an R package's 'CITATION' file to the [Zotero](https://www.zotero.org/) desktop app through its [local connector](https://www.zotero.org/support/dev/client_coding/connector_http_server). Zotero must be running, but you don't need an API key.
 
 ## Installation
 

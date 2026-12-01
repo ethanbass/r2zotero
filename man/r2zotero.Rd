@@ -32,8 +32,8 @@ Invisibly, a list with one element per citation entry: the
 duplicate.
 }
 \description{
-Send citations from the \code{\link{citation}} function directly to Zotero
-library through the Zotero JSON web API.
+Send citations from the \code{\link[=citation]{citation()}} function directly to the Zotero
+desktop application through its local connector.
 }
 \details{
 As with Zotero browser plugins, the Zotero desktop application must be
